@@ -1,0 +1,38 @@
+body {
+
+    background: linear-gradient( #d2f0fc);
+    text-align: center;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #3d3527;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+
+.imgFinal {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.mensaje {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
